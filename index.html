@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Duggisetty Charan Kumar — Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Duggisetty Charan Kumar, B.Tech CSE (AI & DS) student at Narayana Engineering College, Nellore. C, C++, Java, and Funverse."
+    />
+    <meta name="theme-color" content="#F2F4F3" id="meta-theme-color" />
+    <meta property="og:title" content="Duggisetty Charan Kumar — Portfolio" />
+    <meta
+      property="og:description"
+      content="B.Tech CSE (AI & DS) student at Narayana Engineering College, Nellore. C, C++, Java, and Funverse."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+    <!-- Classic Editorial Serif & Clean Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Apply saved theme before paint -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("portfolio-theme");
+          var theme = saved || "light";
+          document.documentElement.setAttribute("data-theme", theme);
+          var meta = document.getElementById("meta-theme-color");
+          if (meta) meta.setAttribute("content", theme === "dark" ? "#101513" : "#F2F4F3");
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="paper-grain" aria-hidden="true"></div>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Navigation -->
+    <header class="masthead" id="top">
+      <div class="container masthead-inner">
+        <a href="#home" class="masthead-brand" id="masthead-brand"></a>
+
+        <div class="masthead-right">
+          <nav class="masthead-nav" aria-label="Primary navigation">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#certifications" class="nav-link" id="nav-certifications" hidden>Certifications</a>
+            <a href="#contact" class="nav-link">Contact</a>
+          </nav>
+
+          <button
+            type="button"
+            class="theme-pill"
+            id="theme-toggle"
+            aria-label="Switch to dark mode"
+            title="Toggle light and dark theme"
+          >
+            <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span class="theme-pill-label" id="theme-toggle-label">Dark</span>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg class="icon-menu" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+            <svg class="icon-close" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobile-menu" hidden>
+        <nav class="container mobile-nav" aria-label="Mobile navigation">
+          <a href="#home" class="mobile-nav-link">Home</a>
+          <a href="#about" class="mobile-nav-link">About</a>
+          <a href="#skills" class="mobile-nav-link">Skills</a>
+          <a href="#projects" class="mobile-nav-link">Projects</a>
+          <a href="#education" class="mobile-nav-link">Education</a>
+          <a href="#certifications" class="mobile-nav-link" id="mobile-nav-certifications" hidden>Certifications</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- 1. Hero Section -->
+      <section class="hero" id="home" aria-labelledby="hero-heading">
+        <div class="container hero-layout">
+          <div class="hero-copy hero-enter">
+            <p class="availability-line">
+              <span class="ornament-diamond" aria-hidden="true"></span>
+              <span id="hero-availability"></span>
+            </p>
+            <h1 class="hero-name" id="hero-heading"></h1>
+            <p class="hero-tagline" id="hero-tagline"></p>
+            <p class="hero-intro" id="hero-intro"></p>
+
+            <div class="hero-actions" id="hero-actions"></div>
+            <p class="hero-secondary-links">
+              <a id="hero-resume-link" class="text-link" href="resume.pdf" download="Duggisetty-Charan-Kumar-Resume.pdf">Download Resume</a>
+              <span class="link-sep" aria-hidden="true">·</span>
+              <a id="hero-mailto-link" class="text-link" href="mailto:charanduggisetty@gmail.com?subject=Portfolio%20Enquiry">Open Mail App</a>
+            </p>
+          </div>
+
+          <figure class="hero-portrait hero-enter hero-enter-delay">
+            <div class="portrait-double-frame">
+              <div class="portrait-inner" id="hero-portrait-container"></div>
+            </div>
+            <figcaption class="plate-caption">
+              <span id="portrait-caption-left"></span>
+              <span id="portrait-caption-right"></span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Delicate Royal Section Divider -->
+      <div class="ornament-rule" aria-hidden="true">
+        <span></span>
+        <i class="ornament-diamond"></i>
+        <span></span>
+      </div>
+
+      <!-- 2. About Me -->
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="meta-label">Profile &amp; Ethos</p>
+            <h2 class="section-title" id="about-heading">About <em>Me</em></h2>
+          </div>
+
+          <div class="about-grid reveal">
+            <div class="about-lead-col">
+              <p class="about-lead drop-cap" id="about-lead"></p>
+              <div class="about-paragraphs" id="about-paragraphs"></div>
+            </div>
+
+            <aside class="about-aside">
+              <div class="aside-block">
+                <p class="meta-label">Career Objective</p>
+                <p class="aside-quote" id="about-objective"></p>
+              </div>
+
+              <div class="aside-block">
+                <p class="meta-label">Focus &amp; Interests</p>
+                <ul class="interest-list" id="about-interests"></ul>
+              </div>
+            </aside>
+          </div>
+
+          <div class="pillars-grid reveal" id="pillars-grid"></div>
+        </div>
+      </section>
+
+      <!-- 3. Skills -->
+      <section class="section section-tinted" id="skills" aria-labelledby="skills-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="meta-label">Capabilities</p>
+            <h2 class="section-title" id="skills-heading">Technical <em>Skills</em></h2>
+          </div>
+
+          <div class="skills-layout reveal">
+            <div class="skills-group">
+              <p class="meta-label">Programming Languages</p>
+              <div class="skills-cards" id="technical-skills-grid"></div>
+            </div>
+
+            <div class="skills-group skills-group-spacer">
+              <p class="meta-label">Languages Known</p>
+              <div class="skills-cards" id="languages-grid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Projects (Dark Sage Contrast Band for Light + Dark elegance) -->
+      <section class="section section-contrast" id="projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="meta-label" id="projects-counter">Selected Work</p>
+            <h2 class="section-title" id="projects-heading">Featured <em>Projects</em></h2>
+          </div>
+
+          <div class="projects-grid" id="projects-grid"></div>
+        </div>
+      </section>
+
+      <!-- 5. Education -->
+      <section class="section section-tinted" id="education" aria-labelledby="education-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="meta-label">Academic Background</p>
+            <h2 class="section-title" id="education-heading"><em>Education</em> Timeline</h2>
+          </div>
+
+          <ol class="royal-timeline reveal" id="education-timeline"></ol>
+        </div>
+      </section>
+
+      <!-- 6. Achievements & Certifications (auto-hidden when all entries are TODO) -->
+      <section class="section" id="certifications" aria-labelledby="certifications-heading" hidden>
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="meta-label">Credentials</p>
+            <h2 class="section-title" id="certifications-heading">Achievements &amp; <em>Certifications</em></h2>
+          </div>
+
+          <div class="cert-list reveal" id="certifications-list"></div>
+        </div>
+      </section>
+
+      <!-- 7. Contact Section -->
+      <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="meta-label">Correspondence</p>
+            <h2 class="section-title" id="contact-heading">Get in <em>Touch</em></h2>
+          </div>
+
+          <div class="contact-layout reveal">
+            <div class="contact-info">
+              <p class="contact-invitation" id="contact-invitation"></p>
+
+              <div class="contact-email-wrap">
+                <a
+                  id="contact-mailto-big"
+                  class="contact-email-display"
+                  href="mailto:charanduggisetty@gmail.com?subject=Portfolio%20Enquiry"
+                >charanduggisetty@gmail.com</a>
+                <button type="button" class="copy-btn" id="copy-email-btn">Copy Email</button>
+              </div>
+
+              <div class="contact-direct-actions">
+                <a
+                  id="contact-gmail-btn"
+                  class="btn-royal btn-solid"
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=charanduggisetty@gmail.com&su=Portfolio%20Enquiry"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Open in Gmail</a>
+                <a
+                  id="contact-resume-btn"
+                  class="btn-royal"
+                  href="resume.pdf"
+                  download="Duggisetty-Charan-Kumar-Resume.pdf"
+                >Download Resume</a>
+              </div>
+
+              <dl class="contact-ledger" id="contact-ledger"></dl>
+            </div>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <p class="meta-label form-eyebrow">Send a Message</p>
+
+              <div class="form-field">
+                <label for="sender-name">Full Name</label>
+                <input id="sender-name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+              </div>
+
+              <div class="form-field">
+                <label for="sender-email">Email Address</label>
+                <input id="sender-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="form-field">
+                <label for="sender-message">Message</label>
+                <textarea id="sender-message" name="message" rows="5" placeholder="Write your enquiry or opportunity details..." required></textarea>
+              </div>
+
+              <p class="form-error" id="form-error" role="alert" hidden></p>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn-royal btn-solid">Compose via Gmail</button>
+                <button type="button" class="text-link btn-as-link" id="form-mailto-submit">Or use mail app</button>
+              </div>
+              <p class="form-note">Opens your email client pre-addressed to charanduggisetty@gmail.com.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="meta-label" id="footer-copy"></p>
+        <div class="footer-links">
+          <a href="#home" class="meta-label footer-link">Back to Top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Interactive Case Study Magazine Spread Drawer -->
+    <div
+      class="drawer-backdrop"
+      id="case-study-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+      hidden
+    >
+      <div class="drawer-panel">
+        <div class="drawer-topbar">
+          <p class="meta-label" id="drawer-plate-label">CASE STUDY</p>
+          <button type="button" class="drawer-close" id="drawer-close" aria-label="Close case study">
+            <span>Close</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true">
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <div class="drawer-scroll">
+          <div class="drawer-spread" id="drawer-content"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Certificate Preview Modal -->
+    <div
+      class="modal-backdrop"
+      id="cert-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cert-modal-title"
+      hidden
+    >
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <p class="meta-label" id="cert-modal-meta"></p>
+            <h3 class="modal-title" id="cert-modal-title">Certificate Preview</h3>
+          </div>
+          <button type="button" class="icon-btn" id="cert-modal-close" aria-label="Close certificate preview">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <div class="modal-body" id="cert-modal-body"></div>
+        <div class="modal-footer">
+          <a id="cert-modal-open" class="btn-royal" href="#" target="_blank" rel="noopener noreferrer">Open in New Tab</a>
+          <a id="cert-modal-download" class="btn-royal btn-solid" href="#" download>Download</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
